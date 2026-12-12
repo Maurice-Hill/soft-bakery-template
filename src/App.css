@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+
+--color-bg:#fcf8f6;
+--color-secondary:#f3dde4;
+--color-accent:#c84b73;
+--color-neutral:#462a34;
+--color-names:#290d0a;
+--color-cardsurface:#ffffff;
+
+
+  --shadow-hard-sm: 3px 3px 0px var(--color-neutral);
+  --shadow-hard-md: 4px 4px 0px var(--color-neutral);
+  --shadow-hard-lg: 6px 6px 0px var(--color-neutral);
+  --shadow-hard-dark-cta: 4px 4px 0px var(--color-secondary);
+  --shadow-hard-dark-cta-hover: 6px 6px 0px var(--color-secondary);
+
+
+
+--font-headline:"Fredoka",sans-serif;
+--font-body:"Quicksand",sans-serif;
+
+--text-body: clamp(0.90rem, calc(0.824rem + 0.355vw), 1.25rem);
+--text-h6: clamp(1.20rem, calc(1.098rem + 0.473vw), 1.67rem);
+--text-h5: clamp(1.60rem, calc(1.464rem + 0.631vw), 2.22rem);
+--text-h4: clamp(2.13rem, calc(1.951rem + 0.841vw), 2.96rem);
+--text-h3: clamp(2.84rem, calc(2.601rem + 1.121vw), 3.95rem);
+--text-h2: clamp(3.79rem, calc(3.467rem + 1.495vw), 5.26rem);
+--text-h1: clamp(5.05rem, calc(4.622rem + 1.992vw), 7.01rem);
+
+--spacing-xs: clamp(0.500rem, calc(0.446rem + 0.254vw), 0.750rem);
+--spacing-sm: clamp(0.625rem, calc(0.557rem + 0.317vw), 0.938rem);
+--spacing-md: clamp(0.781rem, calc(0.696rem + 0.396vw), 1.172rem);
+--spacing-lg: clamp(0.977rem, calc(0.870rem + 0.495vw), 1.465rem);
+--spacing-xl: clamp(1.221rem, calc(1.088rem + 0.619vw), 1.831rem);
+--spacing-2xl: clamp(1.526rem, calc(1.360rem + 0.774vw), 2.289rem);
+--spacing-3xl: clamp(1.907rem, calc(1.700rem + 0.968vw), 2.861rem);
+
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+}
+
+@utility form-input {
+  @apply rounded-md font-body text-body font-semibold
+    text-neutral bg-bg py-sm px-md
+    border-2 border-neutral
+    shadow-hard-sm
+    focus:outline-none focus:ring-2 focus:ring-accent
+    focus:ring-offset-2
+    focus:translate-x-[-3px] focus:translate-y-[-3px];
+}
+
+@utility cta-button-dark {
+  @apply bg-neutral text-bg font-headline font-bold text-body px-6 py-3 rounded-lg border-2 border-neutral shadow-hard-dark-cta hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-hard-dark-cta-hover active:translate-x-0.5 active:translate-y-0.5 active:shadow-none transition-all;
+}
+
+@utility cta-button-light {
+  @apply bg-bg text-neutral font-headline font-bold text-body px-6 py-3 rounded-lg border-2 border-neutral shadow-hard-sm active:translate-x-0.5 active:translate-y-0.5 active:shadow-none transition-all;
+}
+
+@utility heading {
+    @apply font-headline  font-bold text-neutral
+}
