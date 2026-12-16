@@ -37,7 +37,7 @@ function Hero() {
 
         {/* Right Column: Framed Showcase Cake */}
         <div className="w-full max-w-[26rem] mx-auto lg:ml-auto">
-          <div className="bg-cardsurface flex flex-col border-2 border-neutral rounded-xl p-sm shadow-[6px_6px_0px_#3e130f] rotate-[1.5deg]">
+            <div className="bg-cardsurface flex flex-col border-2 border-neutral rounded-xl p-sm shadow-hard-large rotate-[1.5deg]">
             <div className="relative w-full aspect-square overflow-hidden rounded-lg border-2 border-neutral">
               <img
                 src={ValentineCake}
@@ -45,12 +45,13 @@ function Hero() {
                 className="w-full h-full object-cover contrast-[1.08] saturate-[0.95] sepia-[0.22] brightness-[1.08] hue-rotate-[-8deg]"
               />
               {/* Grain */}
-              <div
+                {/*  <div
                 className="absolute inset-0 opacity-[0.08] pointer-events-none"
                 style={{
                   backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://w3.org id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`,
                 }}
               />
+  */}
             </div>
 
             <div className="flex justify-between items-center pt-sm px-xs">
